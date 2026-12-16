@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faiz Ahmad Khan — Video Editor, Motion Designer &amp; Producer</title>
+  <style>
+    :root {
+      --bg: #f6f5f2;
+      --surface: #ffffff;
+      --ink: #171717;
+      --muted: #5c5c5c;
+      --line: #e3e0d8;
+      --accent: #c81e1e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--line);
+      background: rgba(246, 245, 242, 0.95);
+      backdrop-filter: blur(6px);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+
+    .nav-inner {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 16px;
+    }
+
+    nav a {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: var(--ink);
+    }
+
+    section {
+      padding: 46px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 36px;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    h2 {
+      font-size: 26px;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      margin-bottom: 22px;
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .portrait-wrap {
+      width: 164px;
+      height: 206px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #e9e6df;
+    }
+
+    .portrait {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .role-line {
+      font-size: 19px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .bio {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .meta-pill {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 6px;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 12px 20px;
+      border-radius: 6px;
+    }
+
+    .timeline-bar {
+      display: grid;
+      grid-template-columns: 9fr 2fr 2fr 1.6fr;
+      gap: 6px;
+      margin-top: 16px;
+      margin-bottom: 8px;
+    }
+
+    .bar-seg {
+      height: 36px;
+      border-radius: 4px;
+    }
+
+    .seg-1 { background: #8f9499; }
+    .seg-2 { background: #3b4046; }
+    .seg-3 { background: #18191b; }
+    .seg-4 { background: var(--accent); }
+
+    .timeline-years {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .stage-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+    }
+
+    .stage-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .sq {
+      width: 10px;
+      height: 10px;
+      border-radius: 2px;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .stage-title {
+      font-size: 16.5px;
+      font-weight: 600;
+    }
+
+    .stage-sub {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .video-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .video-thumb-link {
+      position: relative;
+      display: block;
+      aspect-ratio: 16 / 9;
+      background: #141517;
+      overflow: hidden;
+    }
+
+    .video-thumb-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      opacity: 0.92;
+      transition: transform 0.25s ease;
+    }
+
+    .video-thumb-link:hover img {
+      transform: scale(1.03);
+      opacity: 1;
+    }
+
+    .play-badge {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.22);
+    }
+
+    .play-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .play-triangle {
+      width: 0;
+      height: 0;
+      margin-left: 4px;
+      border-top: 9px solid transparent;
+      border-bottom: 9px solid transparent;
+      border-left: 15px solid #fff;
+    }
+
+    .video-body {
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+
+    .video-tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .video-title {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .video-link {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .mag-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+
+    .mag-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .mag-preview {
+      background: #ebe8e0;
+      padding: 16px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      min-height: 170px;
+    }
+
+    .spread-page {
+      background: #ffffff;
+      border: 1px solid #dad6cc;
+      border-radius: 3px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .spread-kicker {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .spread-head {
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1.15;
+      color: var(--ink);
+      margin: 4px 0;
+    }
+
+    .spread-lines {
+      display: grid;
+      gap: 4px;
+    }
+
+    .spread-lines span {
+      display: block;
+      height: 4px;
+      background: #dcd8ce;
+      border-radius: 2px;
+    }
+
+    .spread-lines span:last-child {
+      width: 72%;
+    }
+
+    .mag-body {
+      padding: 15px 16px;
+    }
+
+    .mag-title {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .mag-desc {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .work-item {
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .work-item:last-child {
+      border-bottom: 1px solid var(--line);
+    }
+
+    .stat {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 4px;
+      margin-bottom: 10px;
+    }
+
+    .work-title {
+      font-size: 19px;
+      font-weight: 700;
+    }
+
+    .work-meta {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 4px 0 8px;
+    }
+
+    .work-copy {
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .skill-group {
+      margin-bottom: 22px;
+    }
+
+    .skill-heading {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px 12px;
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .role-block {
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .role-period {
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .role-heading {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .role-org {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .bullets {
+      padding-left: 18px;
+      display: grid;
+      gap: 8px;
+      font-size: 15px;
+      color: var(--muted);
+    }
+
+    .edu-note {
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--line);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .contact-cards {
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .contact-label {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 16px;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .contact-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .copy-btn {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .chat-btn {
+      background: var(--accent);
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    footer {
+      padding: 26px 0 44px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    @media (min-width: 640px) {
+      .hero-grid {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 28px;
+      }
+      .portrait-wrap {
+        flex-shrink: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="#top"><span class="dot"></span>FAIZ AHMAD KHAN</a>
+      <nav>
+        <a href="#videos">Videos</a>
+        <a href="#magazine">Magazine</a>
+        <a href="#work">Work</a>
+        <a href="#tools">Tools</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section>
+      <div class="hero-grid">
+        <div class="portrait-wrap" id="portraitBox">
+          <img class="portrait" src="portrait.jpg" alt="Faiz Ahmad Khan" onerror="document.getElementById('portraitBox').style.display='none'" />
+        </div>
+        <div>
+          <div class="eyebrow">UAE</div>
+          <h1>Faiz Ahmad Khan</h1>
+          <p class="role-line">Video editor, motion graphics designer and social media video producer</p>
+          <p class="bio">
+            Thirteen years in broadcast and digital production at India Today Group, followed by social video, event coverage and AI-assisted production in the UAE.
+          </p>
+          <div class="meta-tags">
+            <span class="meta-pill">14+ YRS PRODUCTION</span>
+            <span class="meta-pill">BROADCAST + SOCIAL</span>
+            <span class="meta-pill">HINDI · ENGLISH · URDU</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn" href="#videos">Watch my work</a>
+            <a class="btn-outline" href="#magazine">Magazine layouts</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">CAREER TIMELINE, 2011 TO NOW</div>
+      <h2>From newsroom edit bays to social and event video</h2>
+
+      <div class="timeline-bar" aria-hidden="true">
+        <div class="bar-seg seg-1"></div>
+        <div class="bar-seg seg-2"></div>
+        <div class="bar-seg seg-3"></div>
+        <div class="bar-seg seg-4"></div>
+      </div>
+      <div class="timeline-years">
+        <span>2011</span>
+        <span>2020</span>
+        <span>2022</span>
+        <span>2024</span>
+        <span>2026</span>
+      </div>
+
+      <ul class="stage-list">
+        <li class="stage-item">
+          <span class="sq seg-1"></span>
+          <div>
+            <div class="stage-title">Video Editor</div>
+            <div class="stage-sub">India Today Group · 2011–2020</div>
+          </div>
+        </li>
+        <li class="stage-item">
+          <span class="sq seg-2"></span>
+          <div>
+            <div class="stage-title">Senior Video Editor</div>
+            <div class="stage-sub">India Today Group · 2020–2022</div>
+          </div>
+        </li>
+        <li class="stage-item">
+          <span class="sq seg-3"></span>
+          <div>
+            <div class="stage-title">Senior Video Producer</div>
+            <div class="stage-sub">India Today Group · 2022–2024</div>
+          </div>
+        </li>
+        <li class="stage-item">
+          <span class="sq seg-4"></span>
+          <div>
+            <div class="stage-title">Social Media Marketing &amp; Video Content</div>
+            <div class="stage-sub">Blackwood Events &amp; Productions, UAE · 2025–Present</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="videos">
+      <div class="eyebrow">VIDEOS</div>
+      <h2>Watch my work</h2>
+
+      <div class="video-grid">
+        <article class="video-card">
+          <a class="video-thumb-link" href="https://www.youtube.com/watch?v=YJyovhRbWZ8" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/YJyovhRbWZ8/hqdefault.jpg" alt="Featured Video 01" />
+            <div class="play-badge"><div class="play-circle"><div class="play-triangle"></div></div></div>
+          </a>
+          <div class="video-body">
+            <div>
+              <div class="video-tag">VIDEO 01 · YOUTUBE</div>
+              <div class="video-title">Showreel &amp; Production Cut 01</div>
+            </div>
+            <a class="video-link" href="https://www.youtube.com/watch?v=YJyovhRbWZ8" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <a class="video-thumb-link" href="https://www.youtube.com/watch?v=eXthwT5Oje0" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/eXthwT5Oje0/hqdefault.jpg" alt="Featured Video 02" />
+            <div class="play-badge"><div class="play-circle"><div class="play-triangle"></div></div></div>
+          </a>
+          <div class="video-body">
+            <div>
+              <div class="video-tag">VIDEO 02 · YOUTUBE</div>
+              <div class="video-title">Broadcast &amp; Branded Feature 02</div>
+            </div>
+            <a class="video-link" href="https://www.youtube.com/watch?v=eXthwT5Oje0" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <a class="video-thumb-link" href="https://www.youtube.com/watch?v=lcaCgW_p2Lk" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/lcaCgW_p2Lk/hqdefault.jpg" alt="Featured Video 03" />
+            <div class="play-badge"><div class="play-circle"><div class="play-triangle"></div></div></div>
+          </a>
+          <div class="video-body">
+            <div>
+              <div class="video-tag">VIDEO 03 · YOUTUBE</div>
+              <div class="video-title">Commercial &amp; Event Edit 03</div>
+            </div>
+            <a class="video-link" href="https://www.youtube.com/watch?v=lcaCgW_p2Lk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <a class="video-thumb-link" href="https://www.youtube.com/watch?v=kVjOD35rkn0" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/kVjOD35rkn0/hqdefault.jpg" alt="Featured Video 04" />
+            <div class="play-badge"><div class="play-circle"><div class="play-triangle"></div></div></div>
+          </a>
+          <div class="video-body">
+            <div>
+              <div class="video-tag">VIDEO 04 · YOUTUBE</div>
+              <div class="video-title">Motion &amp; Editorial Story 04</div>
+            </div>
+            <a class="video-link" href="https://www.youtube.com/watch?v=kVjOD35rkn0" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <a class="video-thumb-link" href="https://www.youtube.com/watch?v=9qibyzS2McY" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/9qibyzS2McY/hqdefault.jpg" alt="Featured Video 05" />
+            <div class="play-badge"><div class="play-circle"><div class="play-triangle"></div></div></div>
+          </a>
+          <div class="video-body">
+            <div>
+              <div class="video-tag">VIDEO 05 · YOUTUBE</div>
+              <div class="video-title">Digital &amp; Social Campaign 05</div>
+            </div>
+            <a class="video-link" href="https://www.youtube.com/watch?v=9qibyzS2McY" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <a class="video-thumb-link" href="https://www.youtube.com/watch?v=xyP3DpPXA4A" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/xyP3DpPXA4A/hqdefault.jpg" alt="Featured Video 06" />
+            <div class="play-badge"><div class="play-circle"><div class="play-triangle"></div></div></div>
+          </a>
+          <div class="video-body">
+            <div>
+              <div class="video-tag">VIDEO 06 · YOUTUBE</div>
+              <div class="video-title">Visual Storytelling Cut 06</div>
+            </div>
+            <a class="video-link" href="https://www.youtube.com/watch?v=xyP3DpPXA4A" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <a class="video-thumb-link" href="https://www.youtube.com/watch?v=Dnwijxj35wk" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/Dnwijxj35wk/hqdefault.jpg" alt="Featured Video 07" />
+            <div class="play-badge"><div class="play-circle"><div class="play-triangle"></div></div></div>
+          </a>
+          <div class="video-body">
+            <div>
+              <div class="video-tag">VIDEO 07 · YOUTUBE</div>
+              <div class="video-title">Highlight &amp; Promo Reel 07</div>
+            </div>
+            <a class="video-link" href="https://www.youtube.com/watch?v=Dnwijxj35wk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="magazine">
+      <div class="eyebrow">MAGAZINE &amp; PRINT</div>
+      <h2>Editorial &amp; Publication Spreads</h2>
+
+      <div class="mag-grid">
+        <article class="mag-card">
+          <div class="mag-preview">
+            <div class="spread-page">
+              <div>
+                <div class="spread-kicker">COVER STORY</div>
+                <div class="spread-head">Special Feature Layout</div>
+              </div>
+              <div class="spread-lines"><span></span><span></span><span></span></div>
+            </div>
+            <div class="spread-page">
+              <div>
+                <div class="spread-kicker">EDITORIAL</div>
+                <div class="spread-head">Multi-Column Spread</div>
+              </div>
+              <div class="spread-lines"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="mag-body">
+            <div class="mag-title">Feature Spread &amp; Editorial Typography</div>
+            <p class="mag-desc">Multi-page publication layout, grid hierarchy, and print-ready visual composition designed in InDesign &amp; Illustrator.</p>
+          </div>
+        </article>
+
+        <article class="mag-card">
+          <div class="mag-preview">
+            <div class="spread-page">
+              <div>
+                <div class="spread-kicker">INFOGRAPHIC</div>
+                <div class="spread-head">Visual Data &amp; Story</div>
+              </div>
+              <div class="spread-lines"><span></span><span></span><span></span></div>
+            </div>
+            <div class="spread-page">
+              <div>
+                <div class="spread-kicker">PRINT &amp; DIGITAL</div>
+                <div class="spread-head">Issue Page Design</div>
+              </div>
+              <div class="spread-lines"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="mag-body">
+            <div class="mag-title">Special Issue &amp; Visual Story Layouts</div>
+            <p class="mag-desc">Editorial page direction combining photography, clean pull-quotes, and structured double-page spreads.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="eyebrow">SELECTED WORK</div>
+      <h2>Projects at India Today Group</h2>
+
+      <div class="work-item">
+        <div class="stat">2M+</div>
+        <div class="stat-label">ORGANIC VIEWS</div>
+        <div class="work-title">Mercedes-Benz E-Class launch</div>
+        <div class="work-meta">2023 · SENIOR VIDEO PRODUCER</div>
+        <p class="work-copy">Produced the 360° campaign: a hero film, five digital cutdowns and behind-the-scenes content under tight turnaround.</p>
+      </div>
+
+      <div class="work-item">
+        <div class="stat">25</div>
+        <div class="stat-label">EPISODES</div>
+        <div class="work-title">DLF luxury real estate series</div>
+        <div class="work-meta">2022–2023 · SENIOR VIDEO PRODUCER</div>
+        <p class="work-copy">A cinematic property walkthrough series with custom motion graphics produced for a major real estate developer.</p>
+      </div>
+
+      <div class="work-item">
+        <div class="stat">100+</div>
+        <div class="stat-label">VIDEO ASSETS</div>
+        <div class="work-title">Auto Expo 2020 and 2023</div>
+        <div class="work-meta">LEAD PRODUCER · 3 UNITS</div>
+        <p class="work-copy">Ran three production units over a five-day exhibition schedule delivering fast-turnaround digital and broadcast edits.</p>
+      </div>
+    </section>
+
+    <section id="tools">
+      <div class="eyebrow">TOOLS AND SKILLS</div>
+      <h2>What I work with</h2>
+
+      <div class="skill-group">
+        <div class="skill-heading">Editing</div>
+        <div class="chips">
+          <span class="chip">Premiere Pro</span>
+          <span class="chip">DaVinci Resolve Studio</span>
+          <span class="chip">Final Cut Pro X</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-heading">Motion graphics and VFX</div>
+        <div class="chips">
+          <span class="chip">After Effects</span>
+          <span class="chip">Cinema 4D</span>
+          <span class="chip">3D animation</span>
+          <span class="chip">Compositing</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-heading">Design, print and sound</div>
+        <div class="chips">
+          <span class="chip">Illustrator</span>
+          <span class="chip">Photoshop</span>
+          <span class="chip">InDesign</span>
+          <span class="chip">Audition</span>
+          <span class="chip">Logic Pro X</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-heading">AI tools</div>
+        <div class="chips">
+          <span class="chip">Kling</span>
+          <span class="chip">ElevenLabs</span>
+          <span class="chip">Gemini</span>
+          <span class="chip">Claude</span>
+          <span class="chip">ComfyUI</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-heading">Camera and production</div>
+        <div class="chips">
+          <span class="chip">Sony FX6</span>
+          <span class="chip">Sony FX3</span>
+          <span class="chip">A7S III</span>
+          <span class="chip">Canon C70</span>
+          <span class="chip">RED Komodo</span>
+          <span class="chip">DJI RS3 Pro</span>
+          <span class="chip">Drone</span>
+          <span class="chip">Multi-camera</span>
+          <span class="chip">Live streaming</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="eyebrow">ROLES</div>
+      <h2>Experience</h2>
+
+      <div class="role-block">
+        <div class="role-period">2025 – PRESENT</div>
+        <div class="role-heading">Social media marketing and video content</div>
+        <div class="role-org">Blackwood Events &amp; Productions, UAE</div>
+        <ul class="bullets">
+          <li>Plan and produce social video for the brand and its events, from concept to publishing.</li>
+          <li>Edit event footage into reels, shorts and highlight cuts for each platform.</li>
+          <li>Use AI tools for scripts, visuals and voiceovers alongside multi-camera and live-streamed events.</li>
+        </ul>
+      </div>
+
+      <div class="role-block">
+        <div class="role-period">2022 – 2024</div>
+        <div class="role-heading">Senior Video Producer</div>
+        <div class="role-org">India Today Group, New Delhi</div>
+        <ul class="bullets">
+          <li>Led the video lifecycle from script to broadcast and digital delivery.</li>
+          <li>Produced branded content for Mercedes-Benz, Samsung and DLF.</li>
+          <li>Directed motion graphics packages, channel branding and show opens.</li>
+        </ul>
+      </div>
+
+      <div class="role-block">
+        <div class="role-period">2011 – 2022</div>
+        <div class="role-heading">Video Editor &amp; Senior Video Editor</div>
+        <div class="role-org">India Today Group, New Delhi</div>
+        <ul class="bullets">
+          <li>Edited news packages, features, documentaries, promos and event coverage in a 24x7 newsroom.</li>
+          <li>Designed on-air graphics, lower thirds, transitions and editorial layouts in After Effects, Photoshop and InDesign.</li>
+        </ul>
+      </div>
+
+      <div class="edu-note">
+        EDUCATION · DIPLOMA IN MULTIMEDIA &amp; GRAPHICS, ISOMES NOIDA, 2011 · B.SC. BOTANY, DR. BHIM RAO AMBEDKAR UNIVERSITY, 2010
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="eyebrow">CONTACT</div>
+      <h2>Get in touch</h2>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <div>
+            <div class="contact-label">EMAIL</div>
+            <div class="contact-value" id="emailVal">faizanim1990@gmail.com</div>
+          </div>
+          <div class="contact-actions">
+            <button class="copy-btn" type="button" onclick="copyText('emailVal', this)">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <div class="contact-label">PHONE (UAE)</div>
+            <div class="contact-value" id="phoneVal">+971 54 310 2574</div>
+          </div>
+          <div class="contact-actions">
+            <button class="copy-btn" type="button" onclick="copyText('phoneVal', this)">Copy</button>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <div class="contact-label">WHATSAPP</div>
+            <div class="contact-value" id="waVal">+918588908548</div>
+          </div>
+          <div class="contact-actions">
+            <a class="chat-btn" href="https://wa.me/918588908548" target="_blank" rel="noopener">Chat</a>
+            <button class="copy-btn" type="button" onclick="copyText('waVal', this)">Copy</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    Faiz Ahmad Khan · UAE
+  </footer>
+
+  <script>
+    function copyText(id, btn) {
+      const text = document.getElementById(id).innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        const old = btn.innerText;
+        btn.innerText = "Copied";
+        setTimeout(() => { btn.innerText = old; }, 1200);
+      });
+    }
+  </script>
+</body>
+</html>
